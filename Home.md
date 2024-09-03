@@ -5,7 +5,7 @@ Welcome to the BEAMMP-Good-Utilities wiki!
 All code, is in one lua file to improve performance.
 
 The chat-logger: 
-The chat logger has multiple features, such as, discord integration and logging into a separate txt for backup uses or ease of use/search. To enable the chat-logger, you should go to the top of the page and enable as it says how to. 
+The chat logger has multiple features, such as, discord integration and logging into a separate txt for backup uses or ease of use/search. To enable the chat-logger, you should go to the top of the page and enable as it says how to. If you want the chat to discord system, open the python script, input a webhook, and run the python script, ensure you have python installled. Please check the script before running it, as it can be dangerous running scripts you don't know does. 
 
 The Moderation System: 
 Enable at config, prefix is s!. Example s!kick Dilo Ramming.
